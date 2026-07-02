@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Namaste React</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h1>Top of the root</h1>
+    <div id="root">
+        <h1>Hello World From React !</h1>
+    </div>
+    <h1>Bottom of the root</h1>
+    <!-- Creating an h1 element inside root using javascript -->
+    <!-- <script>
+        const heading = document.createElement("h1");
+        heading.innerHTML = "Hello World from Javascript";
+
+        const root = document.getElementById("root");
+        root.appendChild(heading);
+    </script> -->
+    <!-- 1st CDN link is for core react cdn file -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    
+    <!-- 2nd CDN link is for react DOM cdn file -->
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="./App.js"></script>
+    <!--what is crossorigin : -->
+    <!-- First Native React Code Scripts as provided below -->
+
+    <!-- Now we will see that how can we create a heading element inside root using core react functions -->
+    <!-- Here we have to very mindful and remember that createElement "h1" is created by react core library -->
+    <!-- But when we have to put that element into a DOM then we have to create our first DOM element so here we will use ReactDOM -->
+    <!-- By using ReactDOM.createRoot(document.getElementById("root")) , here we are creating the root element in our virtual DOM -->
+    <!-- root.render(heading) -->
+
+    <!-- <script>
+        const heading = React.createElement("h1" , {} , "Hello World from React !")
+        const root = ReactDOM.createRoot(document.getElementById("root"));
+        root.render(heading)
+    </script> -->
+
+</body>
+</html>
+
+<!-- Why there are two files ? React and React DOM , the first is used to bridge react between different platforms as ReactDOM in case of Browsers and React Native in case of mobile devices-->
